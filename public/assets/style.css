@@ -1,0 +1,49 @@
+:root {
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #263348;
+    background: #f3f5f9;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+.container { max-width: 850px; margin: 48px auto; padding: 0 20px; }
+header { margin-bottom: 28px; }
+h1 { font-size: 2.2rem; margin: 4px 0; }
+h2 { font-size: 1.15rem; margin: 0 0 20px; }
+header p, .list-header span, .empty-state { color: #64748b; }
+.eyebrow { font-size: .75rem; letter-spacing: .12em; font-weight: 700; color: #526bce; }
+.card {
+    background: white;
+    border: 1px solid #e4e9f1;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 18px;
+    box-shadow: 0 5px 20px #26334809;
+}
+.task-form { display: grid; gap: 9px; }
+.task-form label { font-size: .88rem; font-weight: 650; margin-top: 5px; }
+input, select { font: inherit; padding: 11px; border: 1px solid #cbd5e1; border-radius: 7px; background: white; color: #263348; }
+input:focus, select:focus { outline: 2px solid #a5b4fc; }
+.button-group { display: flex; align-items: center; gap: 14px; margin-top: 10px; }
+button { font: inherit; cursor: pointer; border: 0; border-radius: 7px; padding: 10px 15px; background: #455cc5; color: white; font-weight: 600; }
+a { color: #455cc5; text-decoration: none; font-weight: 600; }
+.cancel-link { font-size: .9rem; }
+.list-header { display: flex; justify-content: space-between; align-items: baseline; }
+.list-header span { font-size: .85rem; }
+.task-list { padding: 0; margin: 0; list-style: none; }
+.task-item { border-top: 1px solid #edf0f5; padding: 16px 0; display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.task-details { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; overflow-wrap: anywhere; min-width: 0; }
+.task-title { font-weight: 600; }
+.task-status { font-size: .75rem; font-weight: 700; padding: 4px 9px; border-radius: 99px; white-space: nowrap; }
+.completed { background: #e1f5eb; color: #167444; }
+.pending { background: #fff2d7; color: #9a630d; }
+.task-actions { display: flex; align-items: center; gap: 14px; font-size: .9rem; }
+.delete-button { background: none; color: #bb3b46; padding: 5px; }
+.notice { padding: 14px; border-radius: 8px; margin-bottom: 16px; }
+.success { background: #e1f5eb; color: #166b40; }
+.error { background: #fff0f0; color: #a22e39; }
+@media (max-width: 520px) {
+    .container { margin: 24px auto; }
+    .card { padding: 18px; }
+    .task-item { align-items: flex-start; flex-direction: column; }
+}

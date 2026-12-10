@@ -1,0 +1,40 @@
+# Local secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+/config/database.php
+/config/database.local.php
+*.pem
+*.key
+
+# Generated distributions and downloaded packages
+/dist/
+/build/
+/partial-packages/
+/offline-packages/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.deb
+
+# Runtime data, logs and local backups
+*.log
+*.tmp
+*.bak
+*.bak.*
+*.swp
+*.sqlite
+*.sqlite3
+/.cache/
+
+# Teacher-provided PDFs (not authorized for publication)
+/IOS - Banco de Dados.pdf
+/IOS - Redefinir senha Root BD.pdf
+
+# OS and editor state
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
